@@ -1,4 +1,8 @@
 I am on my way to passing the Cisco DEVASC exam
 Adding a second line to my file
 This is a new feature line
+<<<<<<< HEAD
 This line is from the master branch
+=======
+This line is from the test branch
+>>>>>>> test
